@@ -4,6 +4,8 @@
 
 This project is a proof-of-concept showing how **Ollama**, **MCP (Model Context Protocol)**, and **Microsoft.Extensions.AI (MEAI)** can work together with a custom **SystemTools MCP server** to let an AI **interact directly with the file system**.
 
+![Output](docs/Output.JPG "Output")
+
 ---
 
 ## 🚀 Features
